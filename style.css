@@ -1,0 +1,194 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body{
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Navbar */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#111;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:white;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:16px;
+}
+
+nav a:hover{
+    color:#4da6ff;
+}
+
+/* Hero Section */
+.hero-section{
+    height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#4da6ff,#0056b3);
+    color:white;
+    padding:20px;
+}
+
+.hero-section h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero-section p{
+    font-size:18px;
+    max-width:600px;
+}
+
+/* About Section */
+.container{
+    width:80%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.container h2{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.container p{
+    margin-bottom:15px;
+}
+
+/* Why Us */
+.why{
+    background:white;
+    padding:60px 10%;
+}
+
+.why h1{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+/* Testimonials */
+.testimonial{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-left:5px solid #4da6ff;
+    box-shadow:0 5px 10px rgba(0,0,0,0.05);
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+
+/* About Page */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f5f7fb;
+    margin:0;
+    padding:0;
+}
+
+.about-container{
+    width:70%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.about-container h2{
+    font-size:34px;
+    margin-bottom:20px;
+    color:#222;
+    text-align:center;
+}
+
+.about-container p{
+    font-size:17px;
+    line-height:1.8;
+    margin-bottom:20px;
+    color:#555;
+    text-align:justify;
+}
+
+
+/* Why Page */
+
+.why-container{
+    width:70%;
+    margin:auto;
+    padding:60px 0;
+    text-align:center;
+}
+
+.why-container h1{
+    font-size:36px;
+    margin-bottom:20px;
+    color:#222;
+}
+
+.why-container p{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+
+/* Testimonial Page */
+
+.testimonial-container{
+    width:70%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.testimonial-container h1{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:40px;
+}
+
+.testimonial{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-left:5px solid #007BFF;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+    border-radius:5px;
+}
+
+.testimonial p:first-child{
+    font-style:italic;
+    margin-bottom:10px;
+}
+
+.testimonial p:last-child{
+    font-weight:bold;
+    color:#444;
+}
